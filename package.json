@@ -1,0 +1,15 @@
+{
+  "name": "nalanda-horizon-school-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nalanda Horizon International School - Modern School Website & Admin CMS",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
